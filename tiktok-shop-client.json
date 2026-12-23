@@ -1,5 +1,5 @@
 {
-  "client_id": "https://raw.githubusercontent.com/ruan20260802/muse-oauth-client/main/tiktok-shop-client.json",
+  "client_id": "https://ruan20260802.github.io/muse-oauth-client/tiktok-shop-client.json",
   "client_name": "Muse SlayCurve Shop MCP",
   "redirect_uris": [
     "https://agent.meta.ai/api/hatch/oauth/callback"
