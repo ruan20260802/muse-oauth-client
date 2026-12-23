@@ -1,6 +1,13 @@
 {
   "client_id": "https://ruan20260802.github.io/muse-oauth-client/tiktok-shop-client.json",
   "client_name": "Muse SlayCurve Shop MCP",
+  "client_uri": "https://ruan20260802.github.io/muse-oauth-client/",
+  "logo_uri": "https://ruan20260802.github.io/muse-oauth-client/",
+  "tos_uri": "https://ruan20260802.github.io/muse-oauth-client/",
+  "policy_uri": "https://ruan20260802.github.io/muse-oauth-client/",
+  "contacts": [
+    "yunxijian1688@163.com"
+  ],
   "redirect_uris": [
     "https://agent.meta.ai/api/hatch/oauth/callback"
   ],
@@ -12,5 +19,7 @@
     "code"
   ],
   "token_endpoint_auth_method": "none",
-  "scope": "all:read"
+  "scope": "all:read",
+  "software_id": "muse-slaycurve-shop-mcp",
+  "software_version": "1.0.0"
 }
